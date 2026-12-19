@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Magpie Routing",
+    "description": "在会话顶栏右上角胶囊与浮层中实时可视化本地 Magpie 网关的路由决策。点击 Magpie Routing 胶囊可切换 Stage、Context、Requests 和 Quotas 标签页，查看请求的模型或分组、候选席位选择、故障转移与切换原因、Prompt Token 拆解、供应商配额窗口以及流式输出的估算 tok/s。以只读方式连接本地 Magpie 网关（默认 http://127.0.0.1:3425，可通过 magpieBaseUrl 或 DSH_MAGPIE_BASE_URL 配置），不会修改请求或凭据。由于 Magpie 接口不含 DSH 会话 ID，多会话并发使用相同模型或分组时会话归属为近似匹配。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

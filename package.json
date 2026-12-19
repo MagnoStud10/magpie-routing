@@ -1,0 +1,58 @@
+{
+  "name": "@magnostud10/magpie-routing",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Live Magpie gateway routing visualizer for DeepSeek Harness sessions — animated route stage, candidate selection, failovers, context window breakdown, live estimated tokens/s while streaming, and latency telemetry.",
+  "author": "MagnoStud10",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MagnoStud10/magpie-routing.git"
+  },
+  "homepage": "https://github.com/MagnoStud10/magpie-routing#readme",
+  "bugs": {
+    "url": "https://github.com/MagnoStud10/magpie-routing/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "magpie",
+    "routing",
+    "observability"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.es.md",
+    "README.zh.md",
+    "SECURITY.md",
+    "assets/**",
+    "docs/**",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

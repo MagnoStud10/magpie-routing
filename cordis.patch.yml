@@ -1,0 +1,3 @@
+- insert:
+  - id: magpie-routing
+    name: '@magnostud10/magpie-routing'

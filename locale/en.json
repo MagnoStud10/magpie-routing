@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Magpie Routing",
+    "description": "Live Magpie gateway routing visualizer in the top-right Session header pill and floating chat overlay. Click the Magpie Routing pill to open Stage, Context, Requests, and Quotas tabs showing the requested model or group, real-time candidate selection, failovers and move reasons, prompt token breakdown, provider quota windows, and estimated tok/s while streaming. Connects read-only to your local Magpie gateway (default http://127.0.0.1:3425, configurable via magpieBaseUrl or DSH_MAGPIE_BASE_URL) and never modifies requests or credentials. Session attribution is approximate when concurrent DSH turns share the same model or group because Magpie does not expose DSH session IDs.",
+    "detail": "docs/DETAIL.md"
+  }
+}

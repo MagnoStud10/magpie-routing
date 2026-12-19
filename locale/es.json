@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Magpie Routing",
+    "description": "Visualizador en vivo del enrutado de Magpie en la píldora superior derecha de la cabecera de sesión y en un panel flotante. Haz clic en Magpie Routing para abrir las pestañas Stage, Context, Requests y Quotas y ver el modelo o grupo solicitado, la selección de candidatos, failovers y motivos de cambio, desglose de tokens del prompt, ventanas de cuota y tok/s estimados en streaming. Funciona en modo solo lectura contra tu gateway local Magpie (por defecto http://127.0.0.1:3425, configurable con magpieBaseUrl o DSH_MAGPIE_BASE_URL) y nunca modifica peticiones ni credenciales. La atribución por sesión es aproximada cuando varios turnos de DSH coinciden sobre el mismo modelo o grupo.",
+    "detail": "docs/DETAIL.es.md"
+  }
+}
