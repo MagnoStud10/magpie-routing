@@ -23,6 +23,17 @@ Cuando DeepSeek Harness envía peticiones a través de un gateway local [Magpie]
 - **Pestaña Requests**: turnos enrutados recientes filtrados por **This session** o **All DSH**, con botón **Replay** para reproducir la animación de enrutado.
 - **Pestaña Quotas**: ventanas de cuota por proveedor, saldo restante y temporizadores de reinicio.
 
+## Instalación
+
+Requiere **DeepSeek Harness 0.3.0-rc.4** o superior.
+
+En DSH, abre **Plugins → Add plugin** y elige una fuente:
+
+- **npm** (recomendado): `@magnostud10/magpie-routing`
+- **GitHub** (commit fijado de una versión): `git+https://github.com/MagnoStud10/magpie-routing#<commit-sha>`
+
+Página del paquete: [npmjs.com/package/@magnostud10/magpie-routing](https://www.npmjs.com/package/@magnostud10/magpie-routing)
+
 ## Inicio rápido
 
 1. Asegúrate de tener tu gateway local **Magpie** en marcha (por defecto `http://127.0.0.1:3425`).

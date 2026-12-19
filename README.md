@@ -23,6 +23,17 @@ When DeepSeek Harness sends requests through a local [Magpie](https://github.com
 - **Requests tab**: recent routed turns scoped to **This session** or **All DSH**, with a **Replay** button to step through the routing animation again.
 - **Quotas tab**: provider quota windows, remaining balance, and reset timers.
 
+## Install
+
+Requires **DeepSeek Harness 0.3.0-rc.4** or newer.
+
+In DSH, open **Plugins → Add plugin** and pick one source:
+
+- **npm** (recommended): `@magnostud10/magpie-routing`
+- **GitHub** (pinned release commit): `git+https://github.com/MagnoStud10/magpie-routing#<commit-sha>`
+
+Package page: [npmjs.com/package/@magnostud10/magpie-routing](https://www.npmjs.com/package/@magnostud10/magpie-routing)
+
 ## Quick start
 
 1. Make sure your local **Magpie** gateway is running (default `http://127.0.0.1:3425`).

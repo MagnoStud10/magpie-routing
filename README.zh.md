@@ -23,6 +23,17 @@
 - **Requests 标签页**：按 **This session** 或 **All DSH** 筛选的近期路由记录，支持点击 **Replay** 回放路由过程。
 - **Quotas 标签页**：各供应商配额窗口、剩余余额与重置倒计时。
 
+## 安装
+
+需要 **DeepSeek Harness 0.3.0-rc.4** 或更高版本。
+
+在 DSH 中打开 **Plugins → Add plugin**，并选择一种来源：
+
+- **npm**（推荐）：`@magnostud10/magpie-routing`
+- **GitHub**（固定版本的 commit）：`git+https://github.com/MagnoStud10/magpie-routing#<commit-sha>`
+
+npm 页面：[npmjs.com/package/@magnostud10/magpie-routing](https://www.npmjs.com/package/@magnostud10/magpie-routing)
+
 ## 快速开始
 
 1. 确保本地 **Magpie** 网关正在运行（默认地址 `http://127.0.0.1:3425`）。
