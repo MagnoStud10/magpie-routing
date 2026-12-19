@@ -1,4 +1,4 @@
-[English](README.md) · [Español](README.es.md) · [简体中文](README.zh.md)
+[English](README.md) · [Español](README-es.md) · [简体中文](README-zh.md)
 
 # Magpie Routing for DeepSeek Harness
 
