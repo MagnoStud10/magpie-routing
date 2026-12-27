@@ -64,7 +64,7 @@ By default, Magpie Routing connects to `http://127.0.0.1:3425`. To point it at a
 
 ## Compatibility
 
-- **DeepSeek Harness**: `^0.3.0-rc.4` (tested on `0.3.0-rc.4`)
+- **DeepSeek Harness**: `^0.3.0-rc.4 || ^0.4.0-rc.1` (tested on `0.3.0-rc.4` and `0.4.0-rc.1`)
 - **Magpie**: tested on `0.1.6661`
 - **OS**: Windows, macOS, Linux
 

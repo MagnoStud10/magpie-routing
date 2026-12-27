@@ -1,6 +1,6 @@
 {
   "name": "@magnostud10/magpie-routing",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "module",
   "license": "MIT",
   "description": "Live Magpie gateway routing visualizer for DeepSeek Harness sessions — animated route stage, candidate selection, failovers, context window breakdown, live estimated tokens/s while streaming, and latency telemetry.",
@@ -21,7 +21,7 @@
     "observability"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
@@ -38,6 +38,7 @@
     "README.md",
     "README-es.md",
     "README-zh.md",
+    "CHANGELOG.md",
     "SECURITY.md",
     "assets/**",
     "docs/**",

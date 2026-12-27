@@ -64,7 +64,7 @@ Magpie Routing 默认连接 `http://127.0.0.1:3425`。如需指向其他网关�
 
 ## 兼容性
 
-- **DeepSeek Harness**：`^0.3.0-rc.4`（已在 `0.3.0-rc.4` 测试通过）
+- **DeepSeek Harness**：`^0.3.0-rc.4 || ^0.4.0-rc.1`（已在 `0.3.0-rc.4` 和 `0.4.0-rc.1` 测试通过）
 - **Magpie**：已在 `0.1.6661` 测试通过
 - **操作系统**：Windows、macOS、Linux
 
